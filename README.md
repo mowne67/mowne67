@@ -1,10 +1,1 @@
-I build the systems that make models useful. I'm an AI Engineer with 4 years of experience specialising in building Agents and AI based tools. Drop me a mail if you're interested in working with me! More about me - **[mowne.co.in](https://mowne.co.in)**
-
-*Experience*
--  **[ITO Health](https://itohealth.org)**: Applied AI Engineer   (*Current*)
--  **[Genpact](https://genpact.com)**: Data Scientist   
--  **[Indivia AI](https://indivia.ai)**: Lead AI Engineer   
--  **[IQVIA](https://iqvia.com)**: Analyst
-
-*Education*
-- **[Indian Institute of Technology Madras](https://www.iitm.ac.in)**: B.Tech, 2021
+I build the systems that make models useful. I'm an AI Engineer with 5 years of experience specialising in building Agents and AI based tools. More about me - **[mowne.co.in](https://mowne.co.in)**
